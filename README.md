@@ -1,8 +1,8 @@
 # Vladislav Pavel
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat)](https://www.linkedin.com/in/vladislav-pavel/)
-
 Hey there! I'm a self-taught aspiring quant trader, and I'm drawn to problems involving probability, pricing and game theory. Here are a few things I've built along the way.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat)](https://www.linkedin.com/in/vladislav-pavel/)
 
 ---
 
