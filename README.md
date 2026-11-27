@@ -4,7 +4,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat)](https://www.linkedin.com/in/vladislav-pavel/)
 
-Hi! I'm self-taught, and I'm drawn to problems where the math does the heavy lifting: prices that don't add up, fair ways to share risk between strangers, and games where you can't see half the board. Here are a few things I've built along the way.
+Hey there! I'm a self-taught aspiring quant trader, and I'm drawn to problems involving probability, pricing and game theory. Here are a few things I've built along the way.
 
 ---
 
@@ -80,3 +80,18 @@ Everything runs locally, with no API keys, no market feed, and no database. Ever
 ![statsmodels](https://img.shields.io/badge/statsmodels-4051B5?style=flat)
 
 [→ View repo](https://github.com/VladPaul42/quant-dashboard)
+
+---
+
+### Bootsman Analytics
+
+![Bootsman Analytics, catch against fuel for two ships](bootsman.png)
+
+A desktop app a fishing company actually runs. Each month, for each ship, it records tons of fish caught and tons of fuel burned. You can compare ships over time, see what share of the fleet each one landed, and fit a line through catch against fuel: how much extra fuel a ship burns per extra ton of fish, and how tightly the two move together.
+
+The numbers stay on their computers, and so does the code, which is why this one has no repository.
+
+![Tauri](https://img.shields.io/badge/Tauri-FFC131?style=flat&logo=tauri&logoColor=black)
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat&logo=rust&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat&logo=plotly&logoColor=white)
