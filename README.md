@@ -87,7 +87,7 @@ Everything runs locally, with no API keys, no market feed, and no database. Ever
 
 ![Bootsman Analytics, catch against fuel for two ships](bootsman.png)
 
-A desktop app a fishing company actually runs. Each month, for each ship, it records tons of fish caught and tons of fuel burned. You can compare ships over time, see what share of the fleet each one landed, and fit a line through catch against fuel: how much extra fuel a ship burns per extra ton of fish, and how tightly the two move together.
+A desktop app requested and deployed by a fishing company. Each month, for each ship, it records tons of fish caught and tons of fuel burned. You can compare ships over time, see what share of the fleet each one landed, and fit a line through catch against fuel: how much extra fuel a ship burns per extra ton of fish, and how tightly the two move together.
 
 The numbers stay on their computers, and so does the code, which is why this one has no repository.
 
