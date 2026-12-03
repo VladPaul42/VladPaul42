@@ -44,9 +44,9 @@ This project scans every open event and keeps the ones that are actually tradeab
 
 ---
 
-### [Fair Tontine Toolbox](https://github.com/VladPaul42/fair-tontine-toolbox)
+### [Equitable Tontine Toolbox](https://github.com/VladPaul42/equitable-tontine-toolbox)
 
-![Annuity volatility surface](https://github.com/VladPaul42/fair-tontine-toolbox/raw/HEAD/docs/plots/annuity-volatility-surface.png)
+![Annuity volatility surface](https://github.com/VladPaul42/equitable-tontine-toolbox/raw/HEAD/docs/plots/annuity-volatility-surface.png)
 
 A tontine is a retirement pool where survivors inherit the shares of members who die. No insurer has to hedge against people living too long, which makes it cheaper than an annuity. The catch: put a 50-year-old and a 70-year-old in the same pool on equal terms, and the younger one quietly lives off the older.
 
@@ -58,7 +58,7 @@ Milevsky & Salisbury (2016) found a fix: give each member a participation rate �
 ![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=flat&logo=scipy&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat)
 
-[→ View repo](https://github.com/VladPaul42/fair-tontine-toolbox)
+[→ View repo](https://github.com/VladPaul42/equitable-tontine-toolbox)
 
 ---
 
